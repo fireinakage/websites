@@ -14,7 +14,8 @@ div {
     align-items: center;
     margin: auto;
     margin-top: 50px;
-    height: 500px;
+    height: auto;
+    min-height: 500px;
     border: rgb(117, 1, 1) 10px solid;
     border-radius: 10px;
 }
@@ -72,7 +73,8 @@ div button:active {
 }
 
 div img {
-    width: 150px;
+    width: 20%;
+    max-width: 100%;
     display: block;
     margin: auto;
     margin-top: 15px;

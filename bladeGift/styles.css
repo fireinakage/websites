@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background: url(image.png), rgba(27, 27, 27, 0.7);
+    background-size: cover;
+    background-blend-mode: darken;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+div {
+    width: 50%;
+    background-color: darkred;
+    align-items: center;
+    margin: auto;
+    margin-top: 50px;
+    height: 500px;
+    border: rgb(117, 1, 1) 10px solid;
+    border-radius: 10px;
+}
+
+div h1 {
+    text-align: center;
+    background-color: rgb(126, 1, 1);
+    margin: 0px;
+    font-size: 50px;
+    padding: 10px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+div p {
+    text-align: center;
+    margin: 10px;
+    font-size: 25px;
+    padding: 10px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+div button {
+    display:block;
+    text-align: center;
+    margin: auto;
+    margin-top: 50px;
+    font-size: 25px;
+    padding: 25px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    background-color: rgb(160, 0, 0);
+    border: 5px rgb(167, 0, 0) solid;
+    border-radius: 10px;
+    width: 50%
+}
+
+div button:hover {
+    cursor: pointer;
+}
+
+div button:active {
+   background-color: rgb(145, 0, 0); 
+   border: 5px rgb(152, 1, 1) solid;
+}
+
+div img {
+    width: 150px;
+    display: block;
+    margin: auto;
+    margin-top: 15px;
+}
